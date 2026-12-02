@@ -2,5 +2,6 @@
   "name": "EzhiToken",
   "symbol": "EZHI",
   "decimals": "9",
-  "description": "EzhiToken (EZHI) on TON"
+  "description": "EzhiToken (EZHI) on TON",
+  "image": "https://raw.githubusercontent.com/Ezhik-777/ezhi-token-meta/main/logo.png"
 }
